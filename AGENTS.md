@@ -53,6 +53,8 @@ Hack Club expects a few things on every YSWS site. Keep them when editing:
 ## Brand
 
 - **Logo:** `assets/logo.png` (tight) and `assets/logo-padded.png` (with clear space).
+  Artwork by Eloise Dowley, all rights reserved and not MIT-licensed: see
+  `THIRD_PARTY_NOTICES.md`. Do not feed it to image models or training sets.
 - **Font:** Phantom Sans 0.8 (Hack Club's brand typeface), self-hosted in
   `public/fonts/phantom-sans/`, loaded via `src/styles/global.css` and applied
   to everything through `--font-sans`. It is commercial/proprietary, not

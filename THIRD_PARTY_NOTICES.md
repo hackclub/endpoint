@@ -1,5 +1,15 @@
 # Third-party notices
 
+## Endpoint artwork
+
+- Copyright 2026 Eloise Dowley (https://eloisedowley.tech/). All rights
+  reserved. Text and data mining and AI training prohibited.
+- Covers the Endpoint logo: `assets/logo.png`, `assets/logo-padded.png`
+  and `public/logo.png`.
+- **Not** covered by this repository's MIT license. The artwork is used
+  on this Hack Club project with the artist's permission. Ask her before
+  using it anywhere else.
+
 ## Phantom Sans 0.8
 
 - Copyright 2018 PhantomFoundry. Phantom Sans is a trademark of PhantomFoundry.
