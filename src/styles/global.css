@@ -172,3 +172,17 @@ select,
 textarea {
   font: inherit;
 }
+
+#logo {
+  transition: scale 150ms ease-out;
+}
+
+#logo:hover {
+  scale: 1.2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #logo {
+    transition: none;
+  }
+}
