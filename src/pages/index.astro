@@ -1,48 +1,113 @@
 ---
-import '../styles/global.css';
+import Layout from '../layouts/Layout.astro';
 
-const title = 'Endpoint';
+// YSWS sites have to name their HQ sponsor above the fold, so keep this line
+// in the hero. Leave `name` empty and nothing renders.
+const sponsor = {
+  name: 'Jared (@jps)',
+  role: 'Club Operations Lead, Hack Club',
+};
+
+const slackChannel = 'https://hackclub.slack.com/archives/C0CAAFCDQ4X';
+const description =
+  'Endpoint is a Hack Club YSWS about building APIs, coming to a club near you.';
 ---
 
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="generator" content={Astro.generator} />
-    <meta name="description" content="Endpoint YSWS — coming soon to a club near you." />
-    <link rel="icon" type="image/png" href="/logo.png" />
-    <title>{title}</title>
-  </head>
-  <body>
-    <main>
-      <img src="/logo.png" alt="Endpoint" width="662" height="343" />
-      <p>Coming to a <a href="https://clubs.hackclub.com/" target="_blank" rel="noopener noreferrer">Club</a> near you!</p>
-    </main>
-  </body>
-</html>
+<Layout description={description}>
+  <section class="hero">
+    <h1><img src="/logo.png" alt="Endpoint" width="662" height="343" /></h1>
+    <p class="tagline">Build an API with your club.</p>
+    <p class="lede">{description}</p>
+    {
+      sponsor.name && (
+        <p class="sponsor">
+          Sponsored by {sponsor.name}
+          {sponsor.role && `, ${sponsor.role}`}
+        </p>
+      )
+    }
+    <p class="actions">
+      <a class="button" href={slackChannel}>Join #endpoint on Slack</a>
+      <a href="https://clubs.hackclub.com/">Find or start a club</a>
+    </p>
+  </section>
+</Layout>
 
 <style>
-  img {
-    width: min(420px, 80vw);
-    height: auto;
+  .hero {
+    max-width: var(--measure);
+    margin: 0 auto;
+    padding: clamp(40px, 8vh, 88px) var(--gutter);
+    text-align: center;
+  }
+
+  h1 {
+    margin: 0;
+  }
+
+  h1 img {
     display: block;
+    width: min(440px, 82vw);
     margin: 0 auto;
   }
 
-  p {
-    margin: 24px 0 0;
-    font-size: clamp(20px, 4vw, 32px);
+  .tagline {
+    margin: 28px 0 0;
+    font-size: clamp(2rem, 6vw, 3.25rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  .lede {
+    max-width: 30rem;
+    margin: 16px auto 0;
+    font-size: clamp(1.125rem, 2.4vw, 1.375rem);
+    text-wrap: balance;
+  }
+
+  .sponsor {
+    margin: 16px 0 0;
+    font-size: 1rem;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 24px 32px;
+    margin: 36px 0 0;
     font-weight: 600;
   }
 
-  a {
-    color: var(--navy-900);
-    text-decoration-thickness: 2px;
-    text-underline-offset: 4px;
+  /* Dressed like the logo's letters: solid fill, two outlines, a slight tilt. */
+  .button {
+    display: inline-block;
+    padding: 0.65em 1.15em;
+    background: var(--navy-900);
+    box-shadow: var(--outline);
+    color: var(--white);
+    font-weight: 700;
+    text-decoration: none;
+    transform: rotate(-1.5deg);
+    transition: transform 120ms ease-out;
   }
 
-  a:hover {
-    color: var(--slate-600);
+  .button:hover {
+    transform: rotate(0deg) scale(1.04);
+  }
+
+  .button:focus-visible {
+    outline-offset: 10px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .button {
+      transition: none;
+    }
   }
 </style>

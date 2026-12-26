@@ -103,31 +103,71 @@
   --slate-400: #8492a6;
   --slate-300: #9da8b8;
   --slate-200: #b1b9c6;
+  --white: #fff;
 
   --font-sans:
     'Phantom Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
+  /* Shared layout measurements */
+  --measure: 56rem;
+  --gutter: clamp(20px, 5vw, 40px);
+
+  /* The logo's lettering: solid fill, white outline, slate outline. */
+  --outline: 0 0 0 3px var(--white), 0 0 0 7px var(--slate-600);
+
+  color-scheme: light;
   font-family: var(--font-sans);
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
-html,
-body {
-  height: 100%;
-  margin: 0;
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
-  display: grid;
-  place-items: center;
-  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
   background: var(--slate-200);
   color: var(--navy-900);
   font-family: var(--font-sans);
-  text-align: center;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+/* Short pages sit in the middle of the space above the footer. */
+main {
+  display: grid;
+  flex: 1;
+  align-content: center;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  text-decoration-thickness: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--navy-900);
+  outline-offset: 3px;
 }
 
 button,

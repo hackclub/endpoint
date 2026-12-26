@@ -30,9 +30,25 @@ assets/            brand assets + palette docs (not served publicly)
   PALETTE.md       colour palette reference
   palette.html     click-to-copy swatch page (open in a browser)
 public/            static files copied as-is (favicon lives here)
-src/pages/         Astro pages and routes
+src/layouts/       Layout.astro: <head>, global styles and the footer
+src/components/    Footer.astro: the footer every page gets
+src/pages/         Astro pages and routes (wrap each in Layout)
+src/styles/        global.css: fonts, colour tokens, base styles
 astro.config.mjs   Astro config
 ```
+
+## YSWS site rules
+
+Hack Club expects a few things on every YSWS site. Keep them when editing:
+
+- **Sponsor above the fold.** The home page hero names the HQ sponsor
+  (`sponsor` in `src/pages/index.astro`). It must be visible without scrolling.
+- **Footer** (`src/components/Footer.astro`, on every page via the layout) keeps:
+  - the nonprofit line: "Hack Club is a 501(c)(3) nonprofit (EIN: 81-2908499)"
+  - a link to the fulfillment bounty: `https://forms.hackclub.com/bounty`
+  - links to Hack Club, the code of conduct, and privacy and terms
+  - the artwork notice for Eloise Dowley, worded as she asked for it
+- No separate credits page. Credits live in the footer.
 
 ## Brand
 
