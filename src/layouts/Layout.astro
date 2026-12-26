@@ -1,15 +1,6 @@
 ---
 import '../styles/global.css';
 import Footer from '../components/Footer.astro';
-
-interface Props {
-  /** Page name. Omit on the home page. */
-  title?: string;
-  description: string;
-}
-
-const { title, description } = Astro.props;
-const pageTitle = title ? `${title} · Endpoint` : 'Endpoint, a Hack Club YSWS';
 ---
 
 <!doctype html>
@@ -18,13 +9,19 @@ const pageTitle = title ? `${title} · Endpoint` : 'Endpoint, a Hack Club YSWS';
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
-    <meta name="description" content={description} />
+    <meta
+      name="description"
+      content="Endpoint is a Hack Club YSWS about building APIs, coming to a club near you."
+    />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Endpoint" />
-    <meta property="og:title" content={pageTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:title" content="Endpoint, a Hack Club YSWS" />
+    <meta
+      property="og:description"
+      content="Endpoint is a Hack Club YSWS about building APIs, coming to a club near you."
+    />
     <link rel="icon" type="image/png" href="/logo.png" />
-    <title>{pageTitle}</title>
+    <title>Endpoint, a Hack Club YSWS</title>
   </head>
   <body>
     <main>

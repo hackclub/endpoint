@@ -1,27 +1,14 @@
----
-// Every page gets this footer through Layout.astro. YSWS sites are expected to
-// carry the nonprofit line and the fulfillment bounty link, so keep both when
-// editing. See "YSWS site rules" in AGENTS.md.
-const links = [
-  { label: 'Hack Club', href: 'https://hackclub.com/' },
-  { label: 'Clubs', href: 'https://clubs.hackclub.com/' },
-  { label: 'Slack', href: 'https://hackclub.com/slack/' },
-  { label: 'Fulfillment bounty', href: 'https://forms.hackclub.com/bounty' },
-  { label: 'Code of conduct', href: 'https://hackclub.com/conduct/' },
-  { label: 'Privacy and terms', href: 'https://hackclub.com/privacy-and-terms' },
-  { label: 'Source', href: 'https://github.com/hackclub/endpoint' },
-];
----
-
 <footer>
   <div class="inner">
     <nav aria-label="Footer">
       <ul>
-        {links.map((link) => (
-          <li>
-            <a href={link.href}>{link.label}</a>
-          </li>
-        ))}
+        <li><a href="https://hackclub.com/">Hack Club</a></li>
+        <li><a href="https://clubs.hackclub.com/">Clubs</a></li>
+        <li><a href="https://hackclub.com/slack/">Slack</a></li>
+        <li><a href="https://forms.hackclub.com/bounty">Fulfillment bounty</a></li>
+        <li><a href="https://hackclub.com/conduct/">Code of conduct</a></li>
+        <li><a href="https://hackclub.com/privacy-and-terms">Privacy and terms</a></li>
+        <li><a href="https://github.com/hackclub/endpoint">Source</a></li>
       </ul>
     </nav>
     <p>
@@ -29,9 +16,8 @@ const links = [
       501(c)(3) nonprofit (EIN: 81-2908499).
     </p>
     <p class="credits">
-      Made by Jacob Navaratne and Freddie Yershon. Artwork © 2026 Eloise
-      Dowley. All rights reserved. Text and data mining and AI training
-      prohibited.
+      Made by <a href="https://jacob.navaratne.uk/">Jacob Navaratne</a> and <a href="https://freddieyershon.co.uk/">Freddie Yershon</a>.
+      Artwork © 2026 <a href="https://eloisedowley.tech/">Eloise Dowley</a>. All rights reserved.
     </p>
   </div>
 </footer>
@@ -72,6 +58,17 @@ const links = [
     margin-top: 8px;
     color: var(--slate-300);
     font-size: 0.875rem;
+  }
+
+  .credits a {
+    color: inherit;
+    font-weight: inherit;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+
+  .credits a:hover {
+    color: var(--white);
   }
 
   :focus-visible {

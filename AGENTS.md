@@ -42,7 +42,7 @@ astro.config.mjs   Astro config
 Hack Club expects a few things on every YSWS site. Keep them when editing:
 
 - **Sponsor above the fold.** The home page hero names the HQ sponsor
-  (`sponsor` in `src/pages/index.astro`). It must be visible without scrolling.
+  (`src/pages/index.astro`). It must be visible without scrolling.
 - **Footer** (`src/components/Footer.astro`, on every page via the layout) keeps:
   - the nonprofit line: "Hack Club is a 501(c)(3) nonprofit (EIN: 81-2908499)"
   - a link to the fulfillment bounty: `https://forms.hackclub.com/bounty`

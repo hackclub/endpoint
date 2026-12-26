@@ -1,4 +1,3 @@
-/* Phantom Sans 0.8 — Hack Club's brand typeface (see public/fonts/phantom-sans/LICENSE.txt) */
 @font-face {
   font-family: 'Phantom Sans';
   src: url('/fonts/phantom-sans/phantom-sans-100.woff2') format('woff2');
@@ -108,11 +107,9 @@
   --font-sans:
     'Phantom Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
-  /* Shared layout measurements */
   --measure: 56rem;
   --gutter: clamp(20px, 5vw, 40px);
 
-  /* The logo's lettering: solid fill, white outline, slate outline. */
   --outline: 0 0 0 3px var(--white), 0 0 0 7px var(--slate-600);
 
   color-scheme: light;
@@ -143,7 +140,6 @@ body {
   line-height: 1.5;
 }
 
-/* Short pages sit in the middle of the space above the footer. */
 main {
   display: grid;
   flex: 1;

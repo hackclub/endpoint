@@ -1,33 +1,22 @@
 ---
 import Layout from '../layouts/Layout.astro';
-
-// YSWS sites have to name their HQ sponsor above the fold, so keep this line
-// in the hero. Leave `name` empty and nothing renders.
-const sponsor = {
-  name: 'Jared (@jps)',
-  role: 'Club Operations Lead, Hack Club',
-};
-
-const slackChannel = 'https://hackclub.slack.com/archives/C0CAAFCDQ4X';
-const description =
-  'Endpoint is a Hack Club YSWS about building APIs, coming to a club near you.';
 ---
 
-<Layout description={description}>
+<Layout>
   <section class="hero">
     <h1><img src="/logo.png" alt="Endpoint" width="662" height="343" /></h1>
     <p class="tagline">Build an API with your club.</p>
-    <p class="lede">{description}</p>
-    {
-      sponsor.name && (
-        <p class="sponsor">
-          Sponsored by {sponsor.name}
-          {sponsor.role && `, ${sponsor.role}`}
-        </p>
-      )
-    }
+    <p class="lede">
+      Endpoint is a Hack Club YSWS about building APIs, coming to a club near
+      you.
+    </p>
+    <p class="sponsor">
+      Sponsored by Jared (@jps), Club Operations Lead, Hack Club
+    </p>
     <p class="actions">
-      <a class="button" href={slackChannel}>Join #endpoint on Slack</a>
+      <a class="button" href="https://hackclub.slack.com/archives/C0CAAFCDQ4X">
+        Join #endpoint on Slack
+      </a>
       <a href="https://clubs.hackclub.com/">Find or start a club</a>
     </p>
   </section>
@@ -84,7 +73,6 @@ const description =
     font-weight: 600;
   }
 
-  /* Dressed like the logo's letters: solid fill, two outlines, a slight tilt. */
   .button {
     display: inline-block;
     padding: 0.65em 1.15em;
