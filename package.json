@@ -1,5 +1,8 @@
 {
   "name": "endpoint",
+  "description": "Website for Endpoint, a Hack Club YSWS about building APIs.",
+  "private": true,
+  "license": "MIT",
   "type": "module",
   "version": "0.0.1",
   "engines": {

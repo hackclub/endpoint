@@ -12,13 +12,18 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-
 # environment variables
 .env
-.env.production
+.env.*
 
-# macOS-specific files
+# deploy and editor state
+.vercel/
+.claude/settings.local.json
+
+# OS-specific files
 .DS_Store
+Thumbs.db
+desktop.ini
 
 # jetbrains setting folder
 .idea/

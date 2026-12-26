@@ -5,7 +5,7 @@ Guidance for coding agents working in this repository. `CLAUDE.md` imports this 
 ## Project
 
 - **Endpoint** — a website built with **Astro 7** (minimal template, TypeScript, no UI framework unless added deliberately).
-- Repo: `JacobNavaratne/Endpoint` (public). Main branch: `main`.
+- Repo: `hackclub/endpoint`. Main branch: `main`. Pushing to `main` deploys to Vercel.
 - Package manager: **npm** (`package-lock.json` is committed). Do not switch to pnpm/yarn/bun.
 - Node: `>=22.23.4`.
 
@@ -29,7 +29,7 @@ assets/            brand assets + palette docs (not served publicly)
   logo-padded.png  main logo with padding (827x534)
   PALETTE.md       colour palette reference
   palette.html     click-to-copy swatch page (open in a browser)
-public/            static files copied as-is (favicon lives here)
+public/            static files copied as-is (logo, fonts, robots.txt)
 src/layouts/       Layout.astro: <head>, global styles and the footer
 src/components/    Footer.astro: the footer every page gets
 src/pages/         Astro pages and routes (wrap each in Layout)
