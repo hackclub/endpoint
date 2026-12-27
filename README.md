@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo-padded.png" alt="Endpoint logo. Artwork © 2026 Eloise Dowley. All rights reserved. Text and data mining and AI training prohibited." width="420" />
+  <img src="assets/logo-padded.png" alt="Endpoint logo, © 2026 Eloise Dowley" width="420" />
 </p>
 
 # Endpoint
@@ -27,7 +27,7 @@ Pushing to `main` deploys to Vercel.
 | Path | What it holds |
 | ---- | ------------- |
 | `assets/` | Source logo files and the colour palette reference |
-| `public/` | Files served as they are: logo, fonts, `robots.txt` |
+| `public/` | Files served as they are: logo and fonts |
 | `src/pages/` | Pages |
 | `src/layouts/`, `src/components/` | The shared layout and footer |
 | `src/styles/global.css` | Fonts, colour tokens and base styles |

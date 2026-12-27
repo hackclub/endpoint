@@ -8,7 +8,7 @@ import Layout from '../layouts/Layout.astro';
       <img
         id="logo"
         src="/logo.png"
-        alt="Endpoint logo. Artwork © 2026 Eloise Dowley. All rights reserved. Text and data mining and AI training prohibited."
+        alt="Endpoint logo, © 2026 Eloise Dowley"
         width="662"
         height="343"
       />
@@ -42,10 +42,18 @@ import Layout from '../layouts/Layout.astro';
     margin: 0;
   }
 
-  h1 img {
+  #logo {
     display: block;
     width: min(440px, 82vw);
     margin: 0 auto;
+    transition:
+      scale 150ms ease-out,
+      rotate 150ms ease-out;
+  }
+
+  #logo:hover {
+    scale: 1.2;
+    rotate: -4deg;
   }
 
   .tagline {
@@ -85,7 +93,9 @@ import Layout from '../layouts/Layout.astro';
     display: inline-block;
     padding: 0.65em 1.15em;
     background: var(--navy-900);
-    box-shadow: var(--outline);
+    box-shadow:
+      0 0 0 3px var(--white),
+      0 0 0 7px var(--slate-600);
     color: var(--white);
     font-weight: 700;
     text-decoration: none;
@@ -102,6 +112,7 @@ import Layout from '../layouts/Layout.astro';
   }
 
   @media (prefers-reduced-motion: reduce) {
+    #logo,
     .button {
       transition: none;
     }
