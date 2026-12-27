@@ -19,7 +19,7 @@ npm run preview
 - `src/layouts/Layout.astro` and `src/components/Footer.astro`: the head and footer every page gets
 - `src/styles/global.css`: fonts, colour tokens, base styles
 - `public/`: the logo and fonts, served as they are
-- `assets/`: source logos and `PALETTE.md`
+- `assets/`: source logos, the Hack Club flag and `PALETTE.md`
 
 ## Rules
 

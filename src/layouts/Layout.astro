@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Footer from '../components/Footer.astro';
+import flag from '../../assets/flag-orpheus-top.svg';
 ---
 
 <!doctype html>
@@ -24,9 +25,37 @@ import Footer from '../components/Footer.astro';
     <title>Endpoint, a Hack Club YSWS</title>
   </head>
   <body>
+    <a class="flag" href="https://hackclub.com/">
+      <img src={flag.src} alt="Hack Club" width="280" height="158" />
+    </a>
     <main>
       <slot />
     </main>
     <Footer />
   </body>
 </html>
+
+<style>
+  .flag {
+    position: absolute;
+    top: 0;
+    left: 16px;
+    width: clamp(100px, 20vw, 180px);
+    transform-origin: top left;
+    transition: scale 150ms ease-out;
+  }
+
+  .flag:hover {
+    scale: 1.15;
+  }
+
+  .flag img {
+    display: block;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .flag {
+      transition: none;
+    }
+  }
+</style>
