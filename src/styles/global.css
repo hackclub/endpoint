@@ -174,11 +174,14 @@ textarea {
 }
 
 #logo {
-  transition: scale 150ms ease-out;
+  transition:
+    scale 150ms ease-out,
+    rotate 150ms ease-out;
 }
 
 #logo:hover {
   scale: 1.2;
+  rotate: -4deg;
 }
 
 @media (prefers-reduced-motion: reduce) {
