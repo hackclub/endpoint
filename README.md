@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo-padded.png" alt="Endpoint" width="420" />
+  <img src="assets/logo-padded.png" alt="Endpoint logo. Artwork © 2026 Eloise Dowley. All rights reserved. Text and data mining and AI training prohibited." width="420" />
 </p>
 
 # Endpoint

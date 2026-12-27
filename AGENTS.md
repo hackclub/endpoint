@@ -47,8 +47,11 @@ Hack Club expects a few things on every YSWS site. Keep them when editing:
   - the nonprofit line: "Hack Club is a 501(c)(3) nonprofit (EIN: 81-2908499)"
   - a link to the fulfillment bounty: `https://forms.hackclub.com/bounty`
   - links to Hack Club, the code of conduct, and privacy and terms
-  - the artwork notice for Eloise Dowley, worded as she asked for it
-- No separate credits page. Credits live in the footer.
+- No separate credits page. Credits live in the footer as plain names.
+- **Artwork notice.** Eloise Dowley's rights notice ("All rights reserved.
+  Text and data mining and AI training prohibited.") stays out of the footer,
+  where it reads as covering the whole site. It lives in the logo's alt text,
+  the README and `THIRD_PARTY_NOTICES.md`, and goes on promo material.
 
 ## Brand
 
